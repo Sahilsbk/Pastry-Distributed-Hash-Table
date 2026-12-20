@@ -1,0 +1,8 @@
+ebin/
+*.beam
+erl_crash.dump
+__pycache__/
+.DS_Store
+__MACOSX/
+results/
+.venv/

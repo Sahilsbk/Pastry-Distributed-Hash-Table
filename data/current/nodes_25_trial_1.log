@@ -1,0 +1,1261 @@
+====================================
+          PASTRY OVERLAY SIMULATOR
+====================================
+Number of nodes: 25
+Requests per node: 3
+
+Starting Pastry bootstrap node...
+Bootstrap peer 1 started.
+
+Joining peer 2...
+Peer 2 initialized. Known existing peers: 1
+Peer 2 successfully joined.
+
+Joining peer 3...
+Peer 3 initialized. Known existing peers: 2
+Peer 3 successfully joined.
+
+Joining peer 4...
+Peer 4 initialized. Known existing peers: 3
+Peer 4 successfully joined.
+
+Joining peer 5...
+Peer 5 initialized. Known existing peers: 4
+Peer 5 successfully joined.
+
+Joining peer 6...
+Peer 6 initialized. Known existing peers: 5
+Peer 6 successfully joined.
+
+Joining peer 7...
+Peer 7 initialized. Known existing peers: 6
+Peer 7 successfully joined.
+
+Joining peer 8...
+Peer 8 initialized. Known existing peers: 7
+Peer 8 successfully joined.
+
+Joining peer 9...
+Peer 9 initialized. Known existing peers: 7
+Peer 9 successfully joined.
+
+Joining peer 10...
+Peer 10 initialized. Known existing peers: 7
+Peer 10 successfully joined.
+
+Joining peer 11...
+Peer 11 initialized. Known existing peers: 7
+Peer 11 successfully joined.
+
+Joining peer 12...
+Peer 12 initialized. Known existing peers: 8
+Peer 12 successfully joined.
+
+Joining peer 13...
+Peer 13 initialized. Known existing peers: 8
+Peer 13 successfully joined.
+
+Joining peer 14...
+Peer 14 initialized. Known existing peers: 8
+Peer 14 successfully joined.
+
+Joining peer 15...
+Peer 15 initialized. Known existing peers: 8
+Peer 15 successfully joined.
+
+Joining peer 16...
+Peer 16 initialized. Known existing peers: 6
+Peer 16 successfully joined.
+
+Joining peer 17...
+Peer 17 initialized. Known existing peers: 6
+Peer 17 successfully joined.
+
+Joining peer 18...
+Peer 18 initialized. Known existing peers: 6
+Peer 18 successfully joined.
+
+Joining peer 19...
+Peer 19 initialized. Known existing peers: 6
+Peer 19 successfully joined.
+
+Joining peer 20...
+Peer 20 initialized. Known existing peers: 7
+Peer 20 successfully joined.
+
+Joining peer 21...
+Peer 21 initialized. Known existing peers: 7
+Peer 21 successfully joined.
+
+Joining peer 22...
+Peer 22 initialized. Known existing peers: 7
+Peer 22 successfully joined.
+
+Joining peer 23...
+Peer 23 initialized. Known existing peers: 7
+Peer 23 successfully joined.
+
+Joining peer 24...
+Peer 24 initialized. Known existing peers: 8
+Peer 24 successfully joined.
+
+Joining peer 25...
+Peer 25 initialized. Known existing peers: 8
+Peer 25 successfully joined.
+
+All peer joins completed.
+Total peers: 25
+
+Normal network initialization completed.
+
+====================================
+          PASTRY NETWORK STATE
+====================================
+
+Peer 1:
+  Routing entries: 6
+  Leaf set: #{smaller => [25,24],larger => [2,3]}
+  Neighborhood: [2,3,4,5]
+  Known peers: 10
+
+Peer 2:
+  Routing entries: 6
+  Leaf set: #{smaller => [1,25],larger => [3,4]}
+  Neighborhood: [1,3,4,5]
+  Known peers: 9
+
+Peer 3:
+  Routing entries: 5
+  Leaf set: #{smaller => [2,1],larger => [4,5]}
+  Neighborhood: [2,4,1,5]
+  Known peers: 7
+
+Peer 4:
+  Routing entries: 5
+  Leaf set: #{smaller => [3,2],larger => [5,6]}
+  Neighborhood: [3,5,2,6]
+  Known peers: 7
+
+Peer 5:
+  Routing entries: 5
+  Leaf set: #{smaller => [4,3],larger => [6,7]}
+  Neighborhood: [4,6,3,7]
+  Known peers: 6
+
+Peer 6:
+  Routing entries: 5
+  Leaf set: #{smaller => [5,4],larger => [7,8]}
+  Neighborhood: [5,7,4,8]
+  Known peers: 6
+
+Peer 7:
+  Routing entries: 6
+  Leaf set: #{smaller => [6,5],larger => [8,9]}
+  Neighborhood: [6,8,5,9]
+  Known peers: 8
+
+Peer 8:
+  Routing entries: 6
+  Leaf set: #{smaller => [7,6],larger => [9,10]}
+  Neighborhood: [7,9,6,10]
+  Known peers: 8
+
+Peer 9:
+  Routing entries: 6
+  Leaf set: #{smaller => [8,7],larger => [10,11]}
+  Neighborhood: [8,10,7,11]
+  Known peers: 7
+
+Peer 10:
+  Routing entries: 6
+  Leaf set: #{smaller => [9,8],larger => [11,12]}
+  Neighborhood: [9,11,8,12]
+  Known peers: 7
+
+Peer 11:
+  Routing entries: 6
+  Leaf set: #{smaller => [10,9],larger => [12,13]}
+  Neighborhood: [10,12,9,13]
+  Known peers: 8
+
+Peer 12:
+  Routing entries: 7
+  Leaf set: #{smaller => [11,10],larger => [13,14]}
+  Neighborhood: [11,13,10,14]
+  Known peers: 9
+
+Peer 13:
+  Routing entries: 7
+  Leaf set: #{smaller => [12,11],larger => [14,15]}
+  Neighborhood: [12,14,11,15]
+  Known peers: 8
+
+Peer 14:
+  Routing entries: 7
+  Leaf set: #{smaller => [13,12],larger => [15,16]}
+  Neighborhood: [13,15,12,16]
+  Known peers: 8
+
+Peer 15:
+  Routing entries: 7
+  Leaf set: #{smaller => [14,13],larger => [16,17]}
+  Neighborhood: [14,16,13,17]
+  Known peers: 9
+
+Peer 16:
+  Routing entries: 5
+  Leaf set: #{smaller => [15,14],larger => [17,18]}
+  Neighborhood: [15,17,14,18]
+  Known peers: 7
+
+Peer 17:
+  Routing entries: 5
+  Leaf set: #{smaller => [16,15],larger => [18,19]}
+  Neighborhood: [16,18,15,19]
+  Known peers: 6
+
+Peer 18:
+  Routing entries: 5
+  Leaf set: #{smaller => [17,16],larger => [19,20]}
+  Neighborhood: [17,19,16,20]
+  Known peers: 6
+
+Peer 19:
+  Routing entries: 6
+  Leaf set: #{smaller => [18,17],larger => [20,21]}
+  Neighborhood: [18,20,17,21]
+  Known peers: 8
+
+Peer 20:
+  Routing entries: 6
+  Leaf set: #{smaller => [19,18],larger => [21,22]}
+  Neighborhood: [19,21,18,22]
+  Known peers: 8
+
+Peer 21:
+  Routing entries: 6
+  Leaf set: #{smaller => [20,19],larger => [22,23]}
+  Neighborhood: [20,22,19,23]
+  Known peers: 7
+
+Peer 22:
+  Routing entries: 6
+  Leaf set: #{smaller => [21,20],larger => [23,24]}
+  Neighborhood: [21,23,20,24]
+  Known peers: 7
+
+Peer 23:
+  Routing entries: 6
+  Leaf set: #{smaller => [22,21],larger => [24,25]}
+  Neighborhood: [22,24,21,25]
+  Known peers: 8
+
+Peer 24:
+  Routing entries: 4
+  Leaf set: #{smaller => [23,22],larger => [25,1]}
+  Neighborhood: [23,25,22,21]
+  Known peers: 8
+
+Peer 25:
+  Routing entries: 4
+  Leaf set: #{smaller => [24,23],larger => [1,2]}
+  Neighborhood: [24,23,22,21]
+  Known peers: 9
+
+====================================
+       KEY-VALUE STORAGE TEST
+====================================
+
+Storing a value...
+PUT result: {{ok,{stored,3,"Hello from Pastry key-value storage"},3},1}
+
+Retrieving the stored value...
+GET result: {{ok,{value,3,"Hello from Pastry key-value storage"},3},1}
+KEY-VALUE TEST PASSED!
+
+====================================
+       NORMAL REQUEST WORKLOAD
+====================================
+Expected requests: 75
+Each peer sends one request at each one-second tick.
+Requests from different peers are issued concurrently.
+Peer 14 -> Key 15 -> Peer 15 | Hops: 1
+Peer 15 -> Key 16 -> Peer 16 | Hops: 1
+Peer 16 -> Key 17 -> Peer 17 | Hops: 1
+Peer 17 -> Key 18 -> Peer 18 | Hops: 1
+Peer 18 -> Key 19 -> Peer 19 | Hops: 1
+Peer 19 -> Key 20 -> Peer 20 | Hops: 1
+Peer 20 -> Key 21 -> Peer 21 | Hops: 1
+Peer 21 -> Key 22 -> Peer 22 | Hops: 1
+Peer 22 -> Key 23 -> Peer 23 | Hops: 1
+Peer 24 -> Key 25 -> Peer 25 | Hops: 1
+Peer 13 -> Key 14 -> Peer 14 | Hops: 1
+Peer 23 -> Key 24 -> Peer 24 | Hops: 1
+Peer 7 -> Key 8 -> Peer 8 | Hops: 1
+Peer 6 -> Key 7 -> Peer 7 | Hops: 1
+Peer 9 -> Key 10 -> Peer 10 | Hops: 1
+Peer 8 -> Key 9 -> Peer 9 | Hops: 1
+Peer 10 -> Key 11 -> Peer 11 | Hops: 1
+Peer 25 -> Key 1 -> Peer 1 | Hops: 1
+Peer 5 -> Key 6 -> Peer 6 | Hops: 1
+Peer 1 -> Key 2 -> Peer 2 | Hops: 1
+Peer 11 -> Key 12 -> Peer 12 | Hops: 1
+Peer 12 -> Key 13 -> Peer 13 | Hops: 1
+Peer 2 -> Key 3 -> Peer 3 | Hops: 1
+Peer 4 -> Key 5 -> Peer 5 | Hops: 1
+Peer 3 -> Key 4 -> Peer 4 | Hops: 1
+Peer 9 -> Key 11 -> Peer 11 | Hops: 1
+Peer 8 -> Key 10 -> Peer 10 | Hops: 1
+Peer 2 -> Key 4 -> Peer 4 | Hops: 1
+Peer 3 -> Key 5 -> Peer 5 | Hops: 1
+Peer 1 -> Key 3 -> Peer 3 | Hops: 1
+Peer 4 -> Key 6 -> Peer 6 | Hops: 1
+Peer 5 -> Key 7 -> Peer 7 | Hops: 1
+Peer 6 -> Key 8 -> Peer 8 | Hops: 1
+Peer 7 -> Key 9 -> Peer 9 | Hops: 1
+Peer 11 -> Key 13 -> Peer 13 | Hops: 1
+Peer 17 -> Key 19 -> Peer 19 | Hops: 1
+Peer 18 -> Key 20 -> Peer 20 | Hops: 1
+Peer 25 -> Key 2 -> Peer 2 | Hops: 1
+Peer 19 -> Key 21 -> Peer 21 | Hops: 1
+Peer 13 -> Key 15 -> Peer 15 | Hops: 1
+Peer 20 -> Key 22 -> Peer 22 | Hops: 1
+Peer 14 -> Key 16 -> Peer 16 | Hops: 1
+Peer 15 -> Key 17 -> Peer 17 | Hops: 1
+Peer 21 -> Key 23 -> Peer 23 | Hops: 1
+Peer 22 -> Key 24 -> Peer 24 | Hops: 1
+Peer 16 -> Key 18 -> Peer 18 | Hops: 1
+Peer 23 -> Key 25 -> Peer 25 | Hops: 1
+Peer 10 -> Key 12 -> Peer 12 | Hops: 1
+Peer 12 -> Key 14 -> Peer 14 | Hops: 1
+Peer 24 -> Key 1 -> Peer 1 | Hops: 1
+Peer 16 -> Key 19 -> Peer 19 | Hops: 1
+Peer 5 -> Key 8 -> Peer 8 | Hops: 1
+Peer 8 -> Key 11 -> Peer 11 | Hops: 1
+Peer 15 -> Key 18 -> Peer 18 | Hops: 2
+Peer 17 -> Key 20 -> Peer 20 | Hops: 1
+Peer 1 -> Key 4 -> Peer 4 | Hops: 1
+Peer 20 -> Key 23 -> Peer 23 | Hops: 1
+Peer 2 -> Key 5 -> Peer 5 | Hops: 2
+Peer 3 -> Key 6 -> Peer 6 | Hops: 2
+Peer 4 -> Key 7 -> Peer 7 | Hops: 1
+Peer 13 -> Key 16 -> Peer 16 | Hops: 1
+Peer 6 -> Key 9 -> Peer 9 | Hops: 2
+Peer 9 -> Key 12 -> Peer 12 | Hops: 1
+Peer 14 -> Key 17 -> Peer 17 | Hops: 2
+Peer 23 -> Key 1 -> Peer 1 | Hops: 3
+Peer 7 -> Key 10 -> Peer 10 | Hops: 2
+Peer 12 -> Key 15 -> Peer 15 | Hops: 1
+Peer 21 -> Key 24 -> Peer 24 | Hops: 1
+Peer 18 -> Key 21 -> Peer 21 | Hops: 2
+Peer 19 -> Key 22 -> Peer 22 | Hops: 2
+Peer 22 -> Key 25 -> Peer 25 | Hops: 2
+Peer 24 -> Key 2 -> Peer 2 | Hops: 3
+Peer 25 -> Key 3 -> Peer 3 | Hops: 2
+Peer 11 -> Key 14 -> Peer 14 | Hops: 2
+Peer 10 -> Key 13 -> Peer 13 | Hops: 2
+
+Scheduled requests: 75; collected results: 75
+All scheduled workload requests have a result.
+
+------------------------------------
+NORMAL WORKLOAD RESULTS
+------------------------------------
+Requests: 75
+Successful: 75
+Failed: 0
+Success rate: 100.00%
+Total successful hops: 91
+Average hops per successful request: 1.213
+------------------------------------
+
+====================================
+     ARBITRARY-KEY ROUTING TEST
+====================================
+Live peers: 25
+Test keys: 27
+Expected tests: 675
+PASS source=1 key=0 expected=1 actual=1 hops=0
+PASS source=1 key=1 expected=1 actual=1 hops=0
+PASS source=1 key=2 expected=2 actual=2 hops=1
+PASS source=1 key=3 expected=3 actual=3 hops=1
+PASS source=1 key=7 expected=7 actual=7 hops=2
+PASS source=1 key=15 expected=15 actual=15 hops=2
+PASS source=1 key=31 expected=25 actual=25 hops=1
+PASS source=1 key=63 expected=25 actual=25 hops=1
+PASS source=1 key=99 expected=25 actual=25 hops=1
+PASS source=1 key=127 expected=25 actual=25 hops=1
+PASS source=1 key=255 expected=25 actual=25 hops=1
+PASS source=1 key=256 expected=25 actual=25 hops=1
+PASS source=1 key=511 expected=25 actual=25 hops=1
+PASS source=1 key=1023 expected=25 actual=25 hops=1
+PASS source=1 key=1024 expected=25 actual=25 hops=1
+PASS source=1 key=2048 expected=25 actual=25 hops=1
+PASS source=1 key=4095 expected=25 actual=25 hops=1
+PASS source=1 key=4096 expected=25 actual=25 hops=1
+PASS source=1 key=8191 expected=25 actual=25 hops=1
+PASS source=1 key=8192 expected=25 actual=25 hops=1
+PASS source=1 key=16383 expected=25 actual=25 hops=1
+PASS source=1 key=16384 expected=25 actual=25 hops=1
+PASS source=1 key=32767 expected=25 actual=25 hops=1
+PASS source=1 key=32768 expected=25 actual=25 hops=1
+PASS source=1 key=49151 expected=1 actual=1 hops=0
+PASS source=1 key=65534 expected=1 actual=1 hops=0
+PASS source=1 key=65535 expected=1 actual=1 hops=0
+PASS source=2 key=0 expected=1 actual=1 hops=1
+PASS source=2 key=1 expected=1 actual=1 hops=1
+PASS source=2 key=2 expected=2 actual=2 hops=0
+PASS source=2 key=3 expected=3 actual=3 hops=1
+PASS source=2 key=7 expected=7 actual=7 hops=2
+PASS source=2 key=15 expected=15 actual=15 hops=2
+PASS source=2 key=31 expected=25 actual=25 hops=1
+PASS source=2 key=63 expected=25 actual=25 hops=1
+PASS source=2 key=99 expected=25 actual=25 hops=1
+PASS source=2 key=127 expected=25 actual=25 hops=1
+PASS source=2 key=255 expected=25 actual=25 hops=1
+PASS source=2 key=256 expected=25 actual=25 hops=1
+PASS source=2 key=511 expected=25 actual=25 hops=1
+PASS source=2 key=1023 expected=25 actual=25 hops=1
+PASS source=2 key=1024 expected=25 actual=25 hops=1
+PASS source=2 key=2048 expected=25 actual=25 hops=1
+PASS source=2 key=4095 expected=25 actual=25 hops=1
+PASS source=2 key=4096 expected=25 actual=25 hops=1
+PASS source=2 key=8191 expected=25 actual=25 hops=1
+PASS source=2 key=8192 expected=25 actual=25 hops=1
+PASS source=2 key=16383 expected=25 actual=25 hops=1
+PASS source=2 key=16384 expected=25 actual=25 hops=1
+PASS source=2 key=32767 expected=25 actual=25 hops=1
+PASS source=2 key=32768 expected=25 actual=25 hops=1
+PASS source=2 key=49151 expected=1 actual=1 hops=1
+PASS source=2 key=65534 expected=1 actual=1 hops=1
+PASS source=2 key=65535 expected=1 actual=1 hops=1
+PASS source=3 key=0 expected=1 actual=1 hops=1
+PASS source=3 key=1 expected=1 actual=1 hops=1
+PASS source=3 key=2 expected=2 actual=2 hops=1
+PASS source=3 key=3 expected=3 actual=3 hops=0
+PASS source=3 key=7 expected=7 actual=7 hops=2
+PASS source=3 key=15 expected=15 actual=15 hops=2
+PASS source=3 key=31 expected=25 actual=25 hops=5
+PASS source=3 key=63 expected=25 actual=25 hops=5
+PASS source=3 key=99 expected=25 actual=25 hops=5
+PASS source=3 key=127 expected=25 actual=25 hops=5
+PASS source=3 key=255 expected=25 actual=25 hops=5
+PASS source=3 key=256 expected=25 actual=25 hops=5
+PASS source=3 key=511 expected=25 actual=25 hops=5
+PASS source=3 key=1023 expected=25 actual=25 hops=5
+PASS source=3 key=1024 expected=25 actual=25 hops=5
+PASS source=3 key=2048 expected=25 actual=25 hops=5
+PASS source=3 key=4095 expected=25 actual=25 hops=5
+PASS source=3 key=4096 expected=25 actual=25 hops=5
+PASS source=3 key=8191 expected=25 actual=25 hops=5
+PASS source=3 key=8192 expected=25 actual=25 hops=5
+PASS source=3 key=16383 expected=25 actual=25 hops=5
+PASS source=3 key=16384 expected=25 actual=25 hops=5
+PASS source=3 key=32767 expected=25 actual=25 hops=5
+PASS source=3 key=32768 expected=25 actual=25 hops=5
+PASS source=3 key=49151 expected=1 actual=1 hops=1
+PASS source=3 key=65534 expected=1 actual=1 hops=1
+PASS source=3 key=65535 expected=1 actual=1 hops=1
+PASS source=4 key=0 expected=1 actual=1 hops=2
+PASS source=4 key=1 expected=1 actual=1 hops=2
+PASS source=4 key=2 expected=2 actual=2 hops=1
+PASS source=4 key=3 expected=3 actual=3 hops=1
+PASS source=4 key=7 expected=7 actual=7 hops=1
+PASS source=4 key=15 expected=15 actual=15 hops=3
+PASS source=4 key=31 expected=25 actual=25 hops=6
+PASS source=4 key=63 expected=25 actual=25 hops=6
+PASS source=4 key=99 expected=25 actual=25 hops=6
+PASS source=4 key=127 expected=25 actual=25 hops=6
+PASS source=4 key=255 expected=25 actual=25 hops=6
+PASS source=4 key=256 expected=25 actual=25 hops=6
+PASS source=4 key=511 expected=25 actual=25 hops=6
+PASS source=4 key=1023 expected=25 actual=25 hops=6
+PASS source=4 key=1024 expected=25 actual=25 hops=6
+PASS source=4 key=2048 expected=25 actual=25 hops=6
+PASS source=4 key=4095 expected=25 actual=25 hops=6
+PASS source=4 key=4096 expected=25 actual=25 hops=6
+PASS source=4 key=8191 expected=25 actual=25 hops=6
+PASS source=4 key=8192 expected=25 actual=25 hops=6
+PASS source=4 key=16383 expected=25 actual=25 hops=6
+PASS source=4 key=16384 expected=25 actual=25 hops=6
+PASS source=4 key=32767 expected=25 actual=25 hops=6
+PASS source=4 key=32768 expected=25 actual=25 hops=6
+PASS source=4 key=49151 expected=1 actual=1 hops=2
+PASS source=4 key=65534 expected=1 actual=1 hops=2
+PASS source=4 key=65535 expected=1 actual=1 hops=2
+PASS source=5 key=0 expected=1 actual=1 hops=2
+PASS source=5 key=1 expected=1 actual=1 hops=2
+PASS source=5 key=2 expected=2 actual=2 hops=2
+PASS source=5 key=3 expected=3 actual=3 hops=1
+PASS source=5 key=7 expected=7 actual=7 hops=1
+PASS source=5 key=15 expected=15 actual=15 hops=3
+PASS source=5 key=31 expected=25 actual=25 hops=6
+PASS source=5 key=63 expected=25 actual=25 hops=6
+PASS source=5 key=99 expected=25 actual=25 hops=6
+PASS source=5 key=127 expected=25 actual=25 hops=6
+PASS source=5 key=255 expected=25 actual=25 hops=6
+PASS source=5 key=256 expected=25 actual=25 hops=6
+PASS source=5 key=511 expected=25 actual=25 hops=6
+PASS source=5 key=1023 expected=25 actual=25 hops=6
+PASS source=5 key=1024 expected=25 actual=25 hops=6
+PASS source=5 key=2048 expected=25 actual=25 hops=6
+PASS source=5 key=4095 expected=25 actual=25 hops=6
+PASS source=5 key=4096 expected=25 actual=25 hops=6
+PASS source=5 key=8191 expected=25 actual=25 hops=6
+PASS source=5 key=8192 expected=25 actual=25 hops=6
+PASS source=5 key=16383 expected=25 actual=25 hops=6
+PASS source=5 key=16384 expected=25 actual=25 hops=6
+PASS source=5 key=32767 expected=25 actual=25 hops=6
+PASS source=5 key=32768 expected=25 actual=25 hops=6
+PASS source=5 key=49151 expected=1 actual=1 hops=2
+PASS source=5 key=65534 expected=1 actual=1 hops=2
+PASS source=5 key=65535 expected=1 actual=1 hops=2
+PASS source=6 key=0 expected=1 actual=1 hops=2
+PASS source=6 key=1 expected=1 actual=1 hops=2
+PASS source=6 key=2 expected=2 actual=2 hops=2
+PASS source=6 key=3 expected=3 actual=3 hops=1
+PASS source=6 key=7 expected=7 actual=7 hops=1
+PASS source=6 key=15 expected=15 actual=15 hops=3
+PASS source=6 key=31 expected=25 actual=25 hops=6
+PASS source=6 key=63 expected=25 actual=25 hops=6
+PASS source=6 key=99 expected=25 actual=25 hops=6
+PASS source=6 key=127 expected=25 actual=25 hops=6
+PASS source=6 key=255 expected=25 actual=25 hops=6
+PASS source=6 key=256 expected=25 actual=25 hops=6
+PASS source=6 key=511 expected=25 actual=25 hops=6
+PASS source=6 key=1023 expected=25 actual=25 hops=6
+PASS source=6 key=1024 expected=25 actual=25 hops=6
+PASS source=6 key=2048 expected=25 actual=25 hops=6
+PASS source=6 key=4095 expected=25 actual=25 hops=6
+PASS source=6 key=4096 expected=25 actual=25 hops=6
+PASS source=6 key=8191 expected=25 actual=25 hops=6
+PASS source=6 key=8192 expected=25 actual=25 hops=6
+PASS source=6 key=16383 expected=25 actual=25 hops=6
+PASS source=6 key=16384 expected=25 actual=25 hops=6
+PASS source=6 key=32767 expected=25 actual=25 hops=6
+PASS source=6 key=32768 expected=25 actual=25 hops=6
+PASS source=6 key=49151 expected=1 actual=1 hops=2
+PASS source=6 key=65534 expected=1 actual=1 hops=2
+PASS source=6 key=65535 expected=1 actual=1 hops=2
+PASS source=7 key=0 expected=1 actual=1 hops=2
+PASS source=7 key=1 expected=1 actual=1 hops=2
+PASS source=7 key=2 expected=2 actual=2 hops=2
+PASS source=7 key=3 expected=3 actual=3 hops=1
+PASS source=7 key=7 expected=7 actual=7 hops=0
+PASS source=7 key=15 expected=15 actual=15 hops=2
+PASS source=7 key=31 expected=25 actual=25 hops=5
+PASS source=7 key=63 expected=25 actual=25 hops=5
+PASS source=7 key=99 expected=25 actual=25 hops=5
+PASS source=7 key=127 expected=25 actual=25 hops=5
+PASS source=7 key=255 expected=25 actual=25 hops=5
+PASS source=7 key=256 expected=25 actual=25 hops=5
+PASS source=7 key=511 expected=25 actual=25 hops=5
+PASS source=7 key=1023 expected=25 actual=25 hops=5
+PASS source=7 key=1024 expected=25 actual=25 hops=5
+PASS source=7 key=2048 expected=25 actual=25 hops=5
+PASS source=7 key=4095 expected=25 actual=25 hops=5
+PASS source=7 key=4096 expected=25 actual=25 hops=5
+PASS source=7 key=8191 expected=25 actual=25 hops=5
+PASS source=7 key=8192 expected=25 actual=25 hops=5
+PASS source=7 key=16383 expected=25 actual=25 hops=5
+PASS source=7 key=16384 expected=25 actual=25 hops=5
+PASS source=7 key=32767 expected=25 actual=25 hops=5
+PASS source=7 key=32768 expected=25 actual=25 hops=5
+PASS source=7 key=49151 expected=1 actual=1 hops=2
+PASS source=7 key=65534 expected=1 actual=1 hops=2
+PASS source=7 key=65535 expected=1 actual=1 hops=2
+PASS source=8 key=0 expected=1 actual=1 hops=2
+PASS source=8 key=1 expected=1 actual=1 hops=2
+PASS source=8 key=2 expected=2 actual=2 hops=2
+PASS source=8 key=3 expected=3 actual=3 hops=1
+PASS source=8 key=7 expected=7 actual=7 hops=1
+PASS source=8 key=15 expected=15 actual=15 hops=2
+PASS source=8 key=31 expected=25 actual=25 hops=5
+PASS source=8 key=63 expected=25 actual=25 hops=5
+PASS source=8 key=99 expected=25 actual=25 hops=5
+PASS source=8 key=127 expected=25 actual=25 hops=5
+PASS source=8 key=255 expected=25 actual=25 hops=5
+PASS source=8 key=256 expected=25 actual=25 hops=5
+PASS source=8 key=511 expected=25 actual=25 hops=5
+PASS source=8 key=1023 expected=25 actual=25 hops=5
+PASS source=8 key=1024 expected=25 actual=25 hops=5
+PASS source=8 key=2048 expected=25 actual=25 hops=5
+PASS source=8 key=4095 expected=25 actual=25 hops=5
+PASS source=8 key=4096 expected=25 actual=25 hops=5
+PASS source=8 key=8191 expected=25 actual=25 hops=5
+PASS source=8 key=8192 expected=25 actual=25 hops=5
+PASS source=8 key=16383 expected=25 actual=25 hops=5
+PASS source=8 key=16384 expected=25 actual=25 hops=5
+PASS source=8 key=32767 expected=25 actual=25 hops=5
+PASS source=8 key=32768 expected=25 actual=25 hops=5
+PASS source=8 key=49151 expected=1 actual=1 hops=2
+PASS source=8 key=65534 expected=1 actual=1 hops=2
+PASS source=8 key=65535 expected=1 actual=1 hops=2
+PASS source=9 key=0 expected=1 actual=1 hops=2
+PASS source=9 key=1 expected=1 actual=1 hops=2
+PASS source=9 key=2 expected=2 actual=2 hops=2
+PASS source=9 key=3 expected=3 actual=3 hops=1
+PASS source=9 key=7 expected=7 actual=7 hops=1
+PASS source=9 key=15 expected=15 actual=15 hops=2
+PASS source=9 key=31 expected=25 actual=25 hops=5
+PASS source=9 key=63 expected=25 actual=25 hops=5
+PASS source=9 key=99 expected=25 actual=25 hops=5
+PASS source=9 key=127 expected=25 actual=25 hops=5
+PASS source=9 key=255 expected=25 actual=25 hops=5
+PASS source=9 key=256 expected=25 actual=25 hops=5
+PASS source=9 key=511 expected=25 actual=25 hops=5
+PASS source=9 key=1023 expected=25 actual=25 hops=5
+PASS source=9 key=1024 expected=25 actual=25 hops=5
+PASS source=9 key=2048 expected=25 actual=25 hops=5
+PASS source=9 key=4095 expected=25 actual=25 hops=5
+PASS source=9 key=4096 expected=25 actual=25 hops=5
+PASS source=9 key=8191 expected=25 actual=25 hops=5
+PASS source=9 key=8192 expected=25 actual=25 hops=5
+PASS source=9 key=16383 expected=25 actual=25 hops=5
+PASS source=9 key=16384 expected=25 actual=25 hops=5
+PASS source=9 key=32767 expected=25 actual=25 hops=5
+PASS source=9 key=32768 expected=25 actual=25 hops=5
+PASS source=9 key=49151 expected=1 actual=1 hops=2
+PASS source=9 key=65534 expected=1 actual=1 hops=2
+PASS source=9 key=65535 expected=1 actual=1 hops=2
+PASS source=10 key=0 expected=1 actual=1 hops=2
+PASS source=10 key=1 expected=1 actual=1 hops=2
+PASS source=10 key=2 expected=2 actual=2 hops=2
+PASS source=10 key=3 expected=3 actual=3 hops=1
+PASS source=10 key=7 expected=7 actual=7 hops=1
+PASS source=10 key=15 expected=15 actual=15 hops=2
+PASS source=10 key=31 expected=25 actual=25 hops=5
+PASS source=10 key=63 expected=25 actual=25 hops=5
+PASS source=10 key=99 expected=25 actual=25 hops=5
+PASS source=10 key=127 expected=25 actual=25 hops=5
+PASS source=10 key=255 expected=25 actual=25 hops=5
+PASS source=10 key=256 expected=25 actual=25 hops=5
+PASS source=10 key=511 expected=25 actual=25 hops=5
+PASS source=10 key=1023 expected=25 actual=25 hops=5
+PASS source=10 key=1024 expected=25 actual=25 hops=5
+PASS source=10 key=2048 expected=25 actual=25 hops=5
+PASS source=10 key=4095 expected=25 actual=25 hops=5
+PASS source=10 key=4096 expected=25 actual=25 hops=5
+PASS source=10 key=8191 expected=25 actual=25 hops=5
+PASS source=10 key=8192 expected=25 actual=25 hops=5
+PASS source=10 key=16383 expected=25 actual=25 hops=5
+PASS source=10 key=16384 expected=25 actual=25 hops=5
+PASS source=10 key=32767 expected=25 actual=25 hops=5
+PASS source=10 key=32768 expected=25 actual=25 hops=5
+PASS source=10 key=49151 expected=1 actual=1 hops=2
+PASS source=10 key=65534 expected=1 actual=1 hops=2
+PASS source=10 key=65535 expected=1 actual=1 hops=2
+PASS source=11 key=0 expected=1 actual=1 hops=2
+PASS source=11 key=1 expected=1 actual=1 hops=2
+PASS source=11 key=2 expected=2 actual=2 hops=2
+PASS source=11 key=3 expected=3 actual=3 hops=1
+PASS source=11 key=7 expected=7 actual=7 hops=1
+PASS source=11 key=15 expected=15 actual=15 hops=2
+PASS source=11 key=31 expected=25 actual=25 hops=5
+PASS source=11 key=63 expected=25 actual=25 hops=5
+PASS source=11 key=99 expected=25 actual=25 hops=5
+PASS source=11 key=127 expected=25 actual=25 hops=5
+PASS source=11 key=255 expected=25 actual=25 hops=5
+PASS source=11 key=256 expected=25 actual=25 hops=5
+PASS source=11 key=511 expected=25 actual=25 hops=5
+PASS source=11 key=1023 expected=25 actual=25 hops=5
+PASS source=11 key=1024 expected=25 actual=25 hops=5
+PASS source=11 key=2048 expected=25 actual=25 hops=5
+PASS source=11 key=4095 expected=25 actual=25 hops=5
+PASS source=11 key=4096 expected=25 actual=25 hops=5
+PASS source=11 key=8191 expected=25 actual=25 hops=5
+PASS source=11 key=8192 expected=25 actual=25 hops=5
+PASS source=11 key=16383 expected=25 actual=25 hops=5
+PASS source=11 key=16384 expected=25 actual=25 hops=5
+PASS source=11 key=32767 expected=25 actual=25 hops=5
+PASS source=11 key=32768 expected=25 actual=25 hops=5
+PASS source=11 key=49151 expected=1 actual=1 hops=2
+PASS source=11 key=65534 expected=1 actual=1 hops=2
+PASS source=11 key=65535 expected=1 actual=1 hops=2
+PASS source=12 key=0 expected=1 actual=1 hops=2
+PASS source=12 key=1 expected=1 actual=1 hops=2
+PASS source=12 key=2 expected=2 actual=2 hops=2
+PASS source=12 key=3 expected=3 actual=3 hops=1
+PASS source=12 key=7 expected=7 actual=7 hops=1
+PASS source=12 key=15 expected=15 actual=15 hops=1
+PASS source=12 key=31 expected=25 actual=25 hops=4
+PASS source=12 key=63 expected=25 actual=25 hops=4
+PASS source=12 key=99 expected=25 actual=25 hops=4
+PASS source=12 key=127 expected=25 actual=25 hops=4
+PASS source=12 key=255 expected=25 actual=25 hops=4
+PASS source=12 key=256 expected=25 actual=25 hops=4
+PASS source=12 key=511 expected=25 actual=25 hops=4
+PASS source=12 key=1023 expected=25 actual=25 hops=4
+PASS source=12 key=1024 expected=25 actual=25 hops=4
+PASS source=12 key=2048 expected=25 actual=25 hops=4
+PASS source=12 key=4095 expected=25 actual=25 hops=4
+PASS source=12 key=4096 expected=25 actual=25 hops=4
+PASS source=12 key=8191 expected=25 actual=25 hops=4
+PASS source=12 key=8192 expected=25 actual=25 hops=4
+PASS source=12 key=16383 expected=25 actual=25 hops=4
+PASS source=12 key=16384 expected=25 actual=25 hops=4
+PASS source=12 key=32767 expected=25 actual=25 hops=4
+PASS source=12 key=32768 expected=25 actual=25 hops=4
+PASS source=12 key=49151 expected=1 actual=1 hops=2
+PASS source=12 key=65534 expected=1 actual=1 hops=2
+PASS source=12 key=65535 expected=1 actual=1 hops=2
+PASS source=13 key=0 expected=1 actual=1 hops=2
+PASS source=13 key=1 expected=1 actual=1 hops=2
+PASS source=13 key=2 expected=2 actual=2 hops=2
+PASS source=13 key=3 expected=3 actual=3 hops=1
+PASS source=13 key=7 expected=7 actual=7 hops=1
+PASS source=13 key=15 expected=15 actual=15 hops=1
+PASS source=13 key=31 expected=25 actual=25 hops=4
+PASS source=13 key=63 expected=25 actual=25 hops=4
+PASS source=13 key=99 expected=25 actual=25 hops=4
+PASS source=13 key=127 expected=25 actual=25 hops=4
+PASS source=13 key=255 expected=25 actual=25 hops=4
+PASS source=13 key=256 expected=25 actual=25 hops=4
+PASS source=13 key=511 expected=25 actual=25 hops=4
+PASS source=13 key=1023 expected=25 actual=25 hops=4
+PASS source=13 key=1024 expected=25 actual=25 hops=4
+PASS source=13 key=2048 expected=25 actual=25 hops=4
+PASS source=13 key=4095 expected=25 actual=25 hops=4
+PASS source=13 key=4096 expected=25 actual=25 hops=4
+PASS source=13 key=8191 expected=25 actual=25 hops=4
+PASS source=13 key=8192 expected=25 actual=25 hops=4
+PASS source=13 key=16383 expected=25 actual=25 hops=4
+PASS source=13 key=16384 expected=25 actual=25 hops=4
+PASS source=13 key=32767 expected=25 actual=25 hops=4
+PASS source=13 key=32768 expected=25 actual=25 hops=4
+PASS source=13 key=49151 expected=1 actual=1 hops=2
+PASS source=13 key=65534 expected=1 actual=1 hops=2
+PASS source=13 key=65535 expected=1 actual=1 hops=2
+PASS source=14 key=0 expected=1 actual=1 hops=2
+PASS source=14 key=1 expected=1 actual=1 hops=2
+PASS source=14 key=2 expected=2 actual=2 hops=2
+PASS source=14 key=3 expected=3 actual=3 hops=1
+PASS source=14 key=7 expected=7 actual=7 hops=1
+PASS source=14 key=15 expected=15 actual=15 hops=1
+PASS source=14 key=31 expected=25 actual=25 hops=4
+PASS source=14 key=63 expected=25 actual=25 hops=4
+PASS source=14 key=99 expected=25 actual=25 hops=4
+PASS source=14 key=127 expected=25 actual=25 hops=4
+PASS source=14 key=255 expected=25 actual=25 hops=4
+PASS source=14 key=256 expected=25 actual=25 hops=4
+PASS source=14 key=511 expected=25 actual=25 hops=4
+PASS source=14 key=1023 expected=25 actual=25 hops=4
+PASS source=14 key=1024 expected=25 actual=25 hops=4
+PASS source=14 key=2048 expected=25 actual=25 hops=4
+PASS source=14 key=4095 expected=25 actual=25 hops=4
+PASS source=14 key=4096 expected=25 actual=25 hops=4
+PASS source=14 key=8191 expected=25 actual=25 hops=4
+PASS source=14 key=8192 expected=25 actual=25 hops=4
+PASS source=14 key=16383 expected=25 actual=25 hops=4
+PASS source=14 key=16384 expected=25 actual=25 hops=4
+PASS source=14 key=32767 expected=25 actual=25 hops=4
+PASS source=14 key=32768 expected=25 actual=25 hops=4
+PASS source=14 key=49151 expected=1 actual=1 hops=2
+PASS source=14 key=65534 expected=1 actual=1 hops=2
+PASS source=14 key=65535 expected=1 actual=1 hops=2
+PASS source=15 key=0 expected=1 actual=1 hops=2
+PASS source=15 key=1 expected=1 actual=1 hops=2
+PASS source=15 key=2 expected=2 actual=2 hops=2
+PASS source=15 key=3 expected=3 actual=3 hops=1
+PASS source=15 key=7 expected=7 actual=7 hops=1
+PASS source=15 key=15 expected=15 actual=15 hops=0
+PASS source=15 key=31 expected=25 actual=25 hops=4
+PASS source=15 key=63 expected=25 actual=25 hops=4
+PASS source=15 key=99 expected=25 actual=25 hops=4
+PASS source=15 key=127 expected=25 actual=25 hops=4
+PASS source=15 key=255 expected=25 actual=25 hops=4
+PASS source=15 key=256 expected=25 actual=25 hops=4
+PASS source=15 key=511 expected=25 actual=25 hops=4
+PASS source=15 key=1023 expected=25 actual=25 hops=4
+PASS source=15 key=1024 expected=25 actual=25 hops=4
+PASS source=15 key=2048 expected=25 actual=25 hops=4
+PASS source=15 key=4095 expected=25 actual=25 hops=4
+PASS source=15 key=4096 expected=25 actual=25 hops=4
+PASS source=15 key=8191 expected=25 actual=25 hops=4
+PASS source=15 key=8192 expected=25 actual=25 hops=4
+PASS source=15 key=16383 expected=25 actual=25 hops=4
+PASS source=15 key=16384 expected=25 actual=25 hops=4
+PASS source=15 key=32767 expected=25 actual=25 hops=4
+PASS source=15 key=32768 expected=25 actual=25 hops=4
+PASS source=15 key=49151 expected=1 actual=1 hops=2
+PASS source=15 key=65534 expected=1 actual=1 hops=2
+PASS source=15 key=65535 expected=1 actual=1 hops=2
+PASS source=16 key=0 expected=1 actual=1 hops=3
+PASS source=16 key=1 expected=1 actual=1 hops=3
+PASS source=16 key=2 expected=2 actual=2 hops=3
+PASS source=16 key=3 expected=3 actual=3 hops=2
+PASS source=16 key=7 expected=7 actual=7 hops=2
+PASS source=16 key=15 expected=15 actual=15 hops=1
+PASS source=16 key=31 expected=25 actual=25 hops=3
+PASS source=16 key=63 expected=25 actual=25 hops=3
+PASS source=16 key=99 expected=25 actual=25 hops=3
+PASS source=16 key=127 expected=25 actual=25 hops=3
+PASS source=16 key=255 expected=25 actual=25 hops=3
+PASS source=16 key=256 expected=25 actual=25 hops=3
+PASS source=16 key=511 expected=25 actual=25 hops=3
+PASS source=16 key=1023 expected=25 actual=25 hops=3
+PASS source=16 key=1024 expected=25 actual=25 hops=3
+PASS source=16 key=2048 expected=25 actual=25 hops=3
+PASS source=16 key=4095 expected=25 actual=25 hops=3
+PASS source=16 key=4096 expected=25 actual=25 hops=3
+PASS source=16 key=8191 expected=25 actual=25 hops=3
+PASS source=16 key=8192 expected=25 actual=25 hops=3
+PASS source=16 key=16383 expected=25 actual=25 hops=3
+PASS source=16 key=16384 expected=25 actual=25 hops=3
+PASS source=16 key=32767 expected=25 actual=25 hops=3
+PASS source=16 key=32768 expected=25 actual=25 hops=3
+PASS source=16 key=49151 expected=1 actual=1 hops=3
+PASS source=16 key=65534 expected=1 actual=1 hops=3
+PASS source=16 key=65535 expected=1 actual=1 hops=3
+PASS source=17 key=0 expected=1 actual=1 hops=3
+PASS source=17 key=1 expected=1 actual=1 hops=3
+PASS source=17 key=2 expected=2 actual=2 hops=3
+PASS source=17 key=3 expected=3 actual=3 hops=2
+PASS source=17 key=7 expected=7 actual=7 hops=2
+PASS source=17 key=15 expected=15 actual=15 hops=1
+PASS source=17 key=31 expected=25 actual=25 hops=3
+PASS source=17 key=63 expected=25 actual=25 hops=3
+PASS source=17 key=99 expected=25 actual=25 hops=3
+PASS source=17 key=127 expected=25 actual=25 hops=3
+PASS source=17 key=255 expected=25 actual=25 hops=3
+PASS source=17 key=256 expected=25 actual=25 hops=3
+PASS source=17 key=511 expected=25 actual=25 hops=3
+PASS source=17 key=1023 expected=25 actual=25 hops=3
+PASS source=17 key=1024 expected=25 actual=25 hops=3
+PASS source=17 key=2048 expected=25 actual=25 hops=3
+PASS source=17 key=4095 expected=25 actual=25 hops=3
+PASS source=17 key=4096 expected=25 actual=25 hops=3
+PASS source=17 key=8191 expected=25 actual=25 hops=3
+PASS source=17 key=8192 expected=25 actual=25 hops=3
+PASS source=17 key=16383 expected=25 actual=25 hops=3
+PASS source=17 key=16384 expected=25 actual=25 hops=3
+PASS source=17 key=32767 expected=25 actual=25 hops=3
+PASS source=17 key=32768 expected=25 actual=25 hops=3
+PASS source=17 key=49151 expected=1 actual=1 hops=3
+PASS source=17 key=65534 expected=1 actual=1 hops=3
+PASS source=17 key=65535 expected=1 actual=1 hops=3
+PASS source=18 key=0 expected=1 actual=1 hops=3
+PASS source=18 key=1 expected=1 actual=1 hops=3
+PASS source=18 key=2 expected=2 actual=2 hops=3
+PASS source=18 key=3 expected=3 actual=3 hops=2
+PASS source=18 key=7 expected=7 actual=7 hops=2
+PASS source=18 key=15 expected=15 actual=15 hops=1
+PASS source=18 key=31 expected=25 actual=25 hops=3
+PASS source=18 key=63 expected=25 actual=25 hops=3
+PASS source=18 key=99 expected=25 actual=25 hops=3
+PASS source=18 key=127 expected=25 actual=25 hops=3
+PASS source=18 key=255 expected=25 actual=25 hops=3
+PASS source=18 key=256 expected=25 actual=25 hops=3
+PASS source=18 key=511 expected=25 actual=25 hops=3
+PASS source=18 key=1023 expected=25 actual=25 hops=3
+PASS source=18 key=1024 expected=25 actual=25 hops=3
+PASS source=18 key=2048 expected=25 actual=25 hops=3
+PASS source=18 key=4095 expected=25 actual=25 hops=3
+PASS source=18 key=4096 expected=25 actual=25 hops=3
+PASS source=18 key=8191 expected=25 actual=25 hops=3
+PASS source=18 key=8192 expected=25 actual=25 hops=3
+PASS source=18 key=16383 expected=25 actual=25 hops=3
+PASS source=18 key=16384 expected=25 actual=25 hops=3
+PASS source=18 key=32767 expected=25 actual=25 hops=3
+PASS source=18 key=32768 expected=25 actual=25 hops=3
+PASS source=18 key=49151 expected=1 actual=1 hops=3
+PASS source=18 key=65534 expected=1 actual=1 hops=3
+PASS source=18 key=65535 expected=1 actual=1 hops=3
+PASS source=19 key=0 expected=1 actual=1 hops=3
+PASS source=19 key=1 expected=1 actual=1 hops=3
+PASS source=19 key=2 expected=2 actual=2 hops=3
+PASS source=19 key=3 expected=3 actual=3 hops=2
+PASS source=19 key=7 expected=7 actual=7 hops=2
+PASS source=19 key=15 expected=15 actual=15 hops=1
+PASS source=19 key=31 expected=25 actual=25 hops=2
+PASS source=19 key=63 expected=25 actual=25 hops=2
+PASS source=19 key=99 expected=25 actual=25 hops=2
+PASS source=19 key=127 expected=25 actual=25 hops=2
+PASS source=19 key=255 expected=25 actual=25 hops=2
+PASS source=19 key=256 expected=25 actual=25 hops=2
+PASS source=19 key=511 expected=25 actual=25 hops=2
+PASS source=19 key=1023 expected=25 actual=25 hops=2
+PASS source=19 key=1024 expected=25 actual=25 hops=2
+PASS source=19 key=2048 expected=25 actual=25 hops=2
+PASS source=19 key=4095 expected=25 actual=25 hops=2
+PASS source=19 key=4096 expected=25 actual=25 hops=2
+PASS source=19 key=8191 expected=25 actual=25 hops=2
+PASS source=19 key=8192 expected=25 actual=25 hops=2
+PASS source=19 key=16383 expected=25 actual=25 hops=2
+PASS source=19 key=16384 expected=25 actual=25 hops=2
+PASS source=19 key=32767 expected=25 actual=25 hops=2
+PASS source=19 key=32768 expected=25 actual=25 hops=2
+PASS source=19 key=49151 expected=1 actual=1 hops=3
+PASS source=19 key=65534 expected=1 actual=1 hops=3
+PASS source=19 key=65535 expected=1 actual=1 hops=3
+PASS source=20 key=0 expected=1 actual=1 hops=3
+PASS source=20 key=1 expected=1 actual=1 hops=3
+PASS source=20 key=2 expected=2 actual=2 hops=3
+PASS source=20 key=3 expected=3 actual=3 hops=2
+PASS source=20 key=7 expected=7 actual=7 hops=2
+PASS source=20 key=15 expected=15 actual=15 hops=1
+PASS source=20 key=31 expected=25 actual=25 hops=2
+PASS source=20 key=63 expected=25 actual=25 hops=2
+PASS source=20 key=99 expected=25 actual=25 hops=2
+PASS source=20 key=127 expected=25 actual=25 hops=2
+PASS source=20 key=255 expected=25 actual=25 hops=2
+PASS source=20 key=256 expected=25 actual=25 hops=2
+PASS source=20 key=511 expected=25 actual=25 hops=2
+PASS source=20 key=1023 expected=25 actual=25 hops=2
+PASS source=20 key=1024 expected=25 actual=25 hops=2
+PASS source=20 key=2048 expected=25 actual=25 hops=2
+PASS source=20 key=4095 expected=25 actual=25 hops=2
+PASS source=20 key=4096 expected=25 actual=25 hops=2
+PASS source=20 key=8191 expected=25 actual=25 hops=2
+PASS source=20 key=8192 expected=25 actual=25 hops=2
+PASS source=20 key=16383 expected=25 actual=25 hops=2
+PASS source=20 key=16384 expected=25 actual=25 hops=2
+PASS source=20 key=32767 expected=25 actual=25 hops=2
+PASS source=20 key=32768 expected=25 actual=25 hops=2
+PASS source=20 key=49151 expected=1 actual=1 hops=3
+PASS source=20 key=65534 expected=1 actual=1 hops=3
+PASS source=20 key=65535 expected=1 actual=1 hops=3
+PASS source=21 key=0 expected=1 actual=1 hops=3
+PASS source=21 key=1 expected=1 actual=1 hops=3
+PASS source=21 key=2 expected=2 actual=2 hops=3
+PASS source=21 key=3 expected=3 actual=3 hops=2
+PASS source=21 key=7 expected=7 actual=7 hops=2
+PASS source=21 key=15 expected=15 actual=15 hops=1
+PASS source=21 key=31 expected=25 actual=25 hops=2
+PASS source=21 key=63 expected=25 actual=25 hops=2
+PASS source=21 key=99 expected=25 actual=25 hops=2
+PASS source=21 key=127 expected=25 actual=25 hops=2
+PASS source=21 key=255 expected=25 actual=25 hops=2
+PASS source=21 key=256 expected=25 actual=25 hops=2
+PASS source=21 key=511 expected=25 actual=25 hops=2
+PASS source=21 key=1023 expected=25 actual=25 hops=2
+PASS source=21 key=1024 expected=25 actual=25 hops=2
+PASS source=21 key=2048 expected=25 actual=25 hops=2
+PASS source=21 key=4095 expected=25 actual=25 hops=2
+PASS source=21 key=4096 expected=25 actual=25 hops=2
+PASS source=21 key=8191 expected=25 actual=25 hops=2
+PASS source=21 key=8192 expected=25 actual=25 hops=2
+PASS source=21 key=16383 expected=25 actual=25 hops=2
+PASS source=21 key=16384 expected=25 actual=25 hops=2
+PASS source=21 key=32767 expected=25 actual=25 hops=2
+PASS source=21 key=32768 expected=25 actual=25 hops=2
+PASS source=21 key=49151 expected=1 actual=1 hops=3
+PASS source=21 key=65534 expected=1 actual=1 hops=3
+PASS source=21 key=65535 expected=1 actual=1 hops=3
+PASS source=22 key=0 expected=1 actual=1 hops=3
+PASS source=22 key=1 expected=1 actual=1 hops=3
+PASS source=22 key=2 expected=2 actual=2 hops=3
+PASS source=22 key=3 expected=3 actual=3 hops=2
+PASS source=22 key=7 expected=7 actual=7 hops=2
+PASS source=22 key=15 expected=15 actual=15 hops=1
+PASS source=22 key=31 expected=25 actual=25 hops=2
+PASS source=22 key=63 expected=25 actual=25 hops=2
+PASS source=22 key=99 expected=25 actual=25 hops=2
+PASS source=22 key=127 expected=25 actual=25 hops=2
+PASS source=22 key=255 expected=25 actual=25 hops=2
+PASS source=22 key=256 expected=25 actual=25 hops=2
+PASS source=22 key=511 expected=25 actual=25 hops=2
+PASS source=22 key=1023 expected=25 actual=25 hops=2
+PASS source=22 key=1024 expected=25 actual=25 hops=2
+PASS source=22 key=2048 expected=25 actual=25 hops=2
+PASS source=22 key=4095 expected=25 actual=25 hops=2
+PASS source=22 key=4096 expected=25 actual=25 hops=2
+PASS source=22 key=8191 expected=25 actual=25 hops=2
+PASS source=22 key=8192 expected=25 actual=25 hops=2
+PASS source=22 key=16383 expected=25 actual=25 hops=2
+PASS source=22 key=16384 expected=25 actual=25 hops=2
+PASS source=22 key=32767 expected=25 actual=25 hops=2
+PASS source=22 key=32768 expected=25 actual=25 hops=2
+PASS source=22 key=49151 expected=1 actual=1 hops=3
+PASS source=22 key=65534 expected=1 actual=1 hops=3
+PASS source=22 key=65535 expected=1 actual=1 hops=3
+PASS source=23 key=0 expected=1 actual=1 hops=3
+PASS source=23 key=1 expected=1 actual=1 hops=3
+PASS source=23 key=2 expected=2 actual=2 hops=3
+PASS source=23 key=3 expected=3 actual=3 hops=2
+PASS source=23 key=7 expected=7 actual=7 hops=2
+PASS source=23 key=15 expected=15 actual=15 hops=1
+PASS source=23 key=31 expected=25 actual=25 hops=1
+PASS source=23 key=63 expected=25 actual=25 hops=1
+PASS source=23 key=99 expected=25 actual=25 hops=1
+PASS source=23 key=127 expected=25 actual=25 hops=1
+PASS source=23 key=255 expected=25 actual=25 hops=1
+PASS source=23 key=256 expected=25 actual=25 hops=1
+PASS source=23 key=511 expected=25 actual=25 hops=1
+PASS source=23 key=1023 expected=25 actual=25 hops=1
+PASS source=23 key=1024 expected=25 actual=25 hops=1
+PASS source=23 key=2048 expected=25 actual=25 hops=1
+PASS source=23 key=4095 expected=25 actual=25 hops=1
+PASS source=23 key=4096 expected=25 actual=25 hops=1
+PASS source=23 key=8191 expected=25 actual=25 hops=1
+PASS source=23 key=8192 expected=25 actual=25 hops=1
+PASS source=23 key=16383 expected=25 actual=25 hops=1
+PASS source=23 key=16384 expected=25 actual=25 hops=1
+PASS source=23 key=32767 expected=25 actual=25 hops=1
+PASS source=23 key=32768 expected=25 actual=25 hops=1
+PASS source=23 key=49151 expected=1 actual=1 hops=3
+PASS source=23 key=65534 expected=1 actual=1 hops=3
+PASS source=23 key=65535 expected=1 actual=1 hops=3
+PASS source=24 key=0 expected=1 actual=1 hops=1
+PASS source=24 key=1 expected=1 actual=1 hops=1
+PASS source=24 key=2 expected=2 actual=2 hops=3
+PASS source=24 key=3 expected=3 actual=3 hops=2
+PASS source=24 key=7 expected=7 actual=7 hops=2
+PASS source=24 key=15 expected=15 actual=15 hops=1
+PASS source=24 key=31 expected=25 actual=25 hops=1
+PASS source=24 key=63 expected=25 actual=25 hops=1
+PASS source=24 key=99 expected=25 actual=25 hops=1
+PASS source=24 key=127 expected=25 actual=25 hops=1
+PASS source=24 key=255 expected=25 actual=25 hops=1
+PASS source=24 key=256 expected=25 actual=25 hops=1
+PASS source=24 key=511 expected=25 actual=25 hops=1
+PASS source=24 key=1023 expected=25 actual=25 hops=1
+PASS source=24 key=1024 expected=25 actual=25 hops=1
+PASS source=24 key=2048 expected=25 actual=25 hops=1
+PASS source=24 key=4095 expected=25 actual=25 hops=1
+PASS source=24 key=4096 expected=25 actual=25 hops=1
+PASS source=24 key=8191 expected=25 actual=25 hops=1
+PASS source=24 key=8192 expected=25 actual=25 hops=1
+PASS source=24 key=16383 expected=25 actual=25 hops=1
+PASS source=24 key=16384 expected=25 actual=25 hops=1
+PASS source=24 key=32767 expected=25 actual=25 hops=1
+PASS source=24 key=32768 expected=25 actual=25 hops=1
+PASS source=24 key=49151 expected=1 actual=1 hops=1
+PASS source=24 key=65534 expected=1 actual=1 hops=1
+PASS source=24 key=65535 expected=1 actual=1 hops=1
+PASS source=25 key=0 expected=1 actual=1 hops=1
+PASS source=25 key=1 expected=1 actual=1 hops=1
+PASS source=25 key=2 expected=2 actual=2 hops=1
+PASS source=25 key=3 expected=3 actual=3 hops=2
+PASS source=25 key=7 expected=7 actual=7 hops=2
+PASS source=25 key=15 expected=15 actual=15 hops=1
+PASS source=25 key=31 expected=25 actual=25 hops=0
+PASS source=25 key=63 expected=25 actual=25 hops=0
+PASS source=25 key=99 expected=25 actual=25 hops=0
+PASS source=25 key=127 expected=25 actual=25 hops=0
+PASS source=25 key=255 expected=25 actual=25 hops=0
+PASS source=25 key=256 expected=25 actual=25 hops=0
+PASS source=25 key=511 expected=25 actual=25 hops=0
+PASS source=25 key=1023 expected=25 actual=25 hops=0
+PASS source=25 key=1024 expected=25 actual=25 hops=0
+PASS source=25 key=2048 expected=25 actual=25 hops=0
+PASS source=25 key=4095 expected=25 actual=25 hops=0
+PASS source=25 key=4096 expected=25 actual=25 hops=0
+PASS source=25 key=8191 expected=25 actual=25 hops=0
+PASS source=25 key=8192 expected=25 actual=25 hops=0
+PASS source=25 key=16383 expected=25 actual=25 hops=0
+PASS source=25 key=16384 expected=25 actual=25 hops=0
+PASS source=25 key=32767 expected=25 actual=25 hops=0
+PASS source=25 key=32768 expected=25 actual=25 hops=0
+PASS source=25 key=49151 expected=1 actual=1 hops=1
+PASS source=25 key=65534 expected=1 actual=1 hops=1
+PASS source=25 key=65535 expected=1 actual=1 hops=1
+
+ROUTING VALIDATION RESULTS
+------------------------------------
+Total tests: 675
+Correct destinations: 675
+Incorrect destinations: 0
+Timeouts: 0
+Correctness rate: 100.00%
+Average hops for correct routes: 2.892
+ROUTING VALIDATION PASSED.
+------------------------------------
+
+====================================
+       NODE FAILURE EXPERIMENT
+====================================
+
+Crashing peer 3...
+Peer 4 detected failure of peer 3. Reason: killed
+Peer 1 detected failure of peer 3. Reason: killed
+Peer 8 detected failure of peer 3. Reason: killed
+Peer 12 detected failure of peer 3. Reason: killed
+Peer 5 detected failure of peer 3. Reason: killed
+Peer 2 detected failure of peer 3. Reason: killed
+Peer 6 detected failure of peer 3. Reason: killed
+Peer 7 detected failure of peer 3. Reason: killed
+Peer 9 detected failure of peer 3. Reason: killed
+Peer 14 detected failure of peer 3. Reason: killed
+Peer 15 detected failure of peer 3. Reason: killed
+Peer 10 detected failure of peer 3. Reason: killed
+Peer 11 detected failure of peer 3. Reason: killed
+Peer 13 detected failure of peer 3. Reason: killed
+Peer 3 has been terminated.
+Remaining peers are attempting recovery.
+
+====================================
+ KEY-VALUE RECOVERY AFTER NODE FAILURE
+====================================
+Retrieving key 3 after peer 3 crashed, from peer 2...
+Post-failure GET result: {{ok,{not_found,3},2},0}
+VALUE NOT RECOVERED: key 3 not found at peer 2, hops=0
+
+Testing requests from 24 live peers.
+Peer 1 -> Key 3 -> Peer 2 | Hops: 1
+Peer 2 -> Key 3 -> Peer 2 | Hops: 0
+Peer 4 -> Key 3 -> Peer 2 | Hops: 1
+Peer 5 -> Key 3 -> Peer 2 | Hops: 1
+Peer 6 -> Key 3 -> Peer 2 | Hops: 1
+Peer 7 -> Key 3 -> Peer 2 | Hops: 1
+Peer 8 -> Key 3 -> Peer 2 | Hops: 2
+Peer 9 -> Key 3 -> Peer 2 | Hops: 2
+Peer 10 -> Key 3 -> Peer 2 | Hops: 1
+Peer 11 -> Key 3 -> Peer 2 | Hops: 1
+Peer 12 -> Key 3 -> Peer 2 | Hops: 2
+Peer 13 -> Key 3 -> Peer 2 | Hops: 1
+Peer 14 -> Key 3 -> Peer 2 | Hops: 2
+Peer 15 -> Key 3 -> Peer 2 | Hops: 1
+Peer 16 -> Key 3 -> Peer 2 | Hops: 2
+Peer 17 -> Key 3 -> Peer 2 | Hops: 2
+Peer 18 -> Key 3 -> Peer 2 | Hops: 2
+Peer 19 -> Key 3 -> Peer 2 | Hops: 2
+Peer 20 -> Key 3 -> Peer 2 | Hops: 2
+Peer 21 -> Key 3 -> Peer 2 | Hops: 2
+Peer 22 -> Key 3 -> Peer 2 | Hops: 2
+Peer 23 -> Key 3 -> Peer 2 | Hops: 2
+Peer 24 -> Key 3 -> Peer 2 | Hops: 2
+Peer 25 -> Key 3 -> Peer 2 | Hops: 2
+
+------------------------------------
+NODE CRASH TEST RESULTS
+------------------------------------
+Requests: 24
+Successful: 24
+Failed: 0
+Success rate: 100.00%
+Total successful hops: 37
+Average hops per successful request: 1.542
+------------------------------------
+
+====================================
+    TEMPORARY CONNECTION FAILURE
+====================================
+
+Disabling connection between peer 1 and peer 2.
+
+Testing requests from 24 live peers.
+Peer 1 -> Key 1 -> Peer 1 | Hops: 0
+Peer 2 -> Key 1 -> Peer 2 | Hops: 0
+Peer 4 -> Key 1 -> Peer 1 | Hops: 1
+Peer 5 -> Key 1 -> Peer 2 | Hops: 1
+Peer 6 -> Key 1 -> Peer 2 | Hops: 1
+Peer 7 -> Key 1 -> Peer 2 | Hops: 1
+Peer 8 -> Key 1 -> Peer 2 | Hops: 2
+Peer 9 -> Key 1 -> Peer 2 | Hops: 2
+Peer 10 -> Key 1 -> Peer 2 | Hops: 1
+Peer 11 -> Key 1 -> Peer 2 | Hops: 1
+Peer 12 -> Key 1 -> Peer 2 | Hops: 2
+Peer 13 -> Key 1 -> Peer 2 | Hops: 1
+Peer 14 -> Key 1 -> Peer 2 | Hops: 2
+Peer 15 -> Key 1 -> Peer 2 | Hops: 1
+Peer 16 -> Key 1 -> Peer 2 | Hops: 2
+Peer 17 -> Key 1 -> Peer 2 | Hops: 2
+Peer 18 -> Key 1 -> Peer 2 | Hops: 2
+Peer 19 -> Key 1 -> Peer 2 | Hops: 2
+Peer 20 -> Key 1 -> Peer 2 | Hops: 2
+Peer 21 -> Key 1 -> Peer 2 | Hops: 2
+Peer 22 -> Key 1 -> Peer 2 | Hops: 2
+Peer 23 -> Key 1 -> Peer 2 | Hops: 2
+Peer 24 -> Key 1 -> Peer 1 | Hops: 1
+Peer 25 -> Key 1 -> Peer 1 | Hops: 1
+
+------------------------------------
+TEMPORARY CONNECTION FAILURE RESULTS
+------------------------------------
+Requests: 24
+Successful: 24
+Failed: 0
+Success rate: 100.00%
+Total successful hops: 34
+Average hops per successful request: 1.417
+------------------------------------
+
+Restoring connection...
+Connection restored.
+
+Testing requests from 24 live peers.
+Peer 1 -> Key 1 -> Peer 1 | Hops: 0
+Peer 2 -> Key 1 -> Peer 1 | Hops: 1
+Peer 4 -> Key 1 -> Peer 1 | Hops: 1
+Peer 5 -> Key 1 -> Peer 1 | Hops: 2
+Peer 6 -> Key 1 -> Peer 1 | Hops: 2
+Peer 7 -> Key 1 -> Peer 1 | Hops: 2
+Peer 8 -> Key 1 -> Peer 1 | Hops: 3
+Peer 9 -> Key 1 -> Peer 1 | Hops: 3
+Peer 10 -> Key 1 -> Peer 1 | Hops: 2
+Peer 11 -> Key 1 -> Peer 1 | Hops: 2
+Peer 12 -> Key 1 -> Peer 1 | Hops: 3
+Peer 13 -> Key 1 -> Peer 1 | Hops: 2
+Peer 14 -> Key 1 -> Peer 1 | Hops: 3
+Peer 15 -> Key 1 -> Peer 1 | Hops: 2
+Peer 16 -> Key 1 -> Peer 1 | Hops: 3
+Peer 17 -> Key 1 -> Peer 1 | Hops: 3
+Peer 18 -> Key 1 -> Peer 1 | Hops: 3
+Peer 19 -> Key 1 -> Peer 1 | Hops: 3
+Peer 20 -> Key 1 -> Peer 1 | Hops: 3
+Peer 21 -> Key 1 -> Peer 1 | Hops: 3
+Peer 22 -> Key 1 -> Peer 1 | Hops: 3
+Peer 23 -> Key 1 -> Peer 1 | Hops: 3
+Peer 24 -> Key 1 -> Peer 1 | Hops: 1
+Peer 25 -> Key 1 -> Peer 1 | Hops: 1
+
+------------------------------------
+AFTER CONNECTION RESTORATION RESULTS
+------------------------------------
+Requests: 24
+Successful: 24
+Failed: 0
+Success rate: 100.00%
+Total successful hops: 54
+Average hops per successful request: 2.250
+------------------------------------
+
+====================================
+    PERMANENT CONNECTION FAILURE
+====================================
+
+Permanently disabling connection 1 <-> 2.
+
+Testing requests from 24 live peers.
+Peer 1 -> Key 1 -> Peer 1 | Hops: 0
+Peer 2 -> Key 1 -> Peer 2 | Hops: 0
+Peer 4 -> Key 1 -> Peer 1 | Hops: 1
+Peer 5 -> Key 1 -> Peer 2 | Hops: 1
+Peer 6 -> Key 1 -> Peer 2 | Hops: 1
+Peer 7 -> Key 1 -> Peer 2 | Hops: 1
+Peer 8 -> Key 1 -> Peer 2 | Hops: 2
+Peer 9 -> Key 1 -> Peer 2 | Hops: 2
+Peer 10 -> Key 1 -> Peer 2 | Hops: 1
+Peer 11 -> Key 1 -> Peer 2 | Hops: 1
+Peer 12 -> Key 1 -> Peer 2 | Hops: 2
+Peer 13 -> Key 1 -> Peer 2 | Hops: 1
+Peer 14 -> Key 1 -> Peer 2 | Hops: 2
+Peer 15 -> Key 1 -> Peer 2 | Hops: 1
+Peer 16 -> Key 1 -> Peer 2 | Hops: 2
+Peer 17 -> Key 1 -> Peer 2 | Hops: 2
+Peer 18 -> Key 1 -> Peer 2 | Hops: 2
+Peer 19 -> Key 1 -> Peer 2 | Hops: 2
+Peer 20 -> Key 1 -> Peer 2 | Hops: 2
+Peer 21 -> Key 1 -> Peer 2 | Hops: 2
+Peer 22 -> Key 1 -> Peer 2 | Hops: 2
+Peer 23 -> Key 1 -> Peer 2 | Hops: 2
+Peer 24 -> Key 1 -> Peer 1 | Hops: 1
+Peer 25 -> Key 1 -> Peer 1 | Hops: 1
+
+------------------------------------
+PERMANENT CONNECTION FAILURE RESULTS
+------------------------------------
+Requests: 24
+Successful: 24
+Failed: 0
+Success rate: 100.00%
+Total successful hops: 34
+Average hops per successful request: 1.417
+------------------------------------
+
+Connection remains disabled for the rest of the experiment.
+
+Simulation execution completed.
+
+Stopping peer actors...
